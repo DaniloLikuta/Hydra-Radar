@@ -30,6 +30,29 @@
     border:solid  1px black;
     border-radius: 14px;
 }
+
+/* Define a largura da barra de rolagem inteira */
+.MainContent::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Define o estilo da "trilha" (o fundo da barra) */
+.MainContent::-webkit-scrollbar-track {
+    background: #727272;
+    border-radius: 10px;
+}
+
+/* Define o estilo do "polegar" (a parte que você arrasta) */
+.MainContent::-webkit-scrollbar-thumb {
+    background: #131414;
+    border-radius: 8px;
+}
+
+/* Efeito ao passar o mouse sobre o polegar */
+.MainContent::-webkit-scrollbar-thumb:hover {
+    background: #3d3d3d;
+}
+
 .TitleDiv {
     color: aliceblue;
 }
