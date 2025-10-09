@@ -1,8 +1,10 @@
 .MainContent {
 
     
-    margin-top: 15vh;
-    margin-bottom: 10vh;
+    margin-top: 2vh;
+    margin-bottom: 5vh;
+    margin-left: 1vw;
+    margin-right: 1vw;
     
     padding: 1%;
 
@@ -17,12 +19,12 @@
     
     align-self: baseline;
 
-    min-height: 75vh;
+    
     max-height: 80vh;
     overflow-y: auto;
     
     height: auto;
-    width: 75vw;
+    width: 80vw;
     
 
     border:solid  1px black;

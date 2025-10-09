@@ -3,6 +3,8 @@
     flex-direction: column;
 
     max-width: 100%;
+    min-height: 20vh;
+    height: auto;
 
     background-color: #efeff1;
     border: solid 1px #dedee0;
