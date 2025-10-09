@@ -18,6 +18,9 @@
     align-self: baseline;
 
     min-height: 75vh;
+    max-height: 80vh;
+    overflow-y: auto;
+    
     height: auto;
     width: 75vw;
     

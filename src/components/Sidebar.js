@@ -1,11 +1,14 @@
-import React from "react";
-import "./SidebarContent.css"
 
+import "./SidebarContent.css"
+import LogoPng from "./img/logolTransparente.png"
+
+
+const logo = LogoPng
 export default function Sidebar(){
     return(
     <div className="SidebarContent">
         <div className="TitleDiv">
-           <img src="img/logoAmareloFundoAzul.png" alt="logo"></img>
+           <img className="logoImage" src={logo}  alt="logo-RDA"></img>
         </div>
 
         <div className="ToolbarContent">
