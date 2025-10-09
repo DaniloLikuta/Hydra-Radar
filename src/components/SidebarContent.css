@@ -42,7 +42,33 @@
 
 }
 .SettingsContent {
+   display: flex;
+   flex-direction: column;
+
     height: 20vh;
 
-    background-color: #52a14b;
+    
 }
+.SettingsContent > button {
+            display: inline-flex; /* Alinha o ícone e o texto corretamente */
+            align-items: center; /* Centra verticalmente o ícone e o texto */
+            justify-content: center; /* Centra horizontalmente */
+            gap: 10px; /* Espaço entre o ícone e o texto */
+            
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #ffa417;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            margin-top: 10px;
+
+            background-color: #00010211;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
