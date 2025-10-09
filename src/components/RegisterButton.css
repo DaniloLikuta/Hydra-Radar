@@ -1,0 +1,21 @@
+.RegisterButton {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 5px;
+  background: #354545;
+  color: #FFA417;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+
+  height: 6vh;
+  width: 12vw;
+
+
+    
+  /* efeitos */
+  transition: background 0.3s ease, transform 0.2s ease; /* suaviza efeito */
+}
+.RegisterButton:hover {
+  transform: scale(1.05);
+}

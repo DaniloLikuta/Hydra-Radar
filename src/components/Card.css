@@ -1,0 +1,14 @@
+.Card {
+    display:inline-flex;
+    flex-direction: column;
+
+    max-width: 100%;
+
+    background-color: #efeff1;
+    border: solid 1px #dedee0;
+
+    border-radius: 12px;
+
+    padding: 1%;
+
+}

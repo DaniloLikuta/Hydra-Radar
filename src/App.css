@@ -1,0 +1,96 @@
+*{
+  box-sizing: border-box;
+}
+/* App.css */
+
+.App {
+  /* Estilos gerais do seu app */
+  min-height: 100vh;
+  width: 100%;
+  /* Importante: configure as propriedades do background para que a imagem apareça corretamente */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 0.3s ease-in-out; /* Efeito suave na troca */
+  display: flex;
+}
+
+.app-login-background {
+  background-image: url('./components/img/FundoLogin.png'); /* Caminho relativo ao CSS ou pasta public */
+}
+
+.app-dashboard-background {
+  /* Pode ser outra imagem 
+  background-image: url('./components/img/FundoLogin.png');
+  */
+  
+  background-color: #d0d0d1; 
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+.Image-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* cobre a tela */
+  z-index: 0;
+
+}
+
+.PanelLogin{
+  /*size*/
+  height: 100%;
+  width: 40vw;
+
+  position: relative;
+  z-index: 1; /* garante que fique por cima */
+  background: rgb(224, 217, 248);
+  display:flex;
+  flex-direction: column;
+  
+  align-items:center; /* Vertical organization*/
+
+  background: rgb(237, 233, 248);
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+
+}
+.PanelLogin p{
+  height: 10vh;
+  text-transform: uppercase;
+  font-size: 2rem;
+  color: #eb9616;
+  
+  
+
+}
+.PanelLogin > .Logo-container {
+  
+  height: 10vh;
+  width: 10vw;
+
+  margin-top: 2vh;
+  margin-bottom: 12vh;
+
+}
+.Logo-container > img{
+  width: 100%;
+  height: auto;
+
+}
+
+
+.Background{
+    box-sizing: border-box;
+    margin: 0;
+
+    width: 60vw;
+}
