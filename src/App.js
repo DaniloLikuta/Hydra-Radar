@@ -10,7 +10,7 @@ function AppContent() {
     ///variable storage the actual page
     const actualPage = useLocation();
 
-   const appClassName = actualPage.pathname === '/' ? 'app-login-background' : 'app-dashboard-background';
+   const appClassName = (actualPage.pathname === '/')  ||(actualPage.pathname === '/register')   ? 'app-login-background': 'app-dashboard-background';
 
   return (
     <div className={`App ${appClassName}`}>

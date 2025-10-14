@@ -1,0 +1,25 @@
+.UserInfo {
+    display: flex;
+    font-size: 14px;
+    color: #666;
+
+    padding: 1%;
+    width: 20%;
+    
+}
+
+.UserInfo  .imgPerfil {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+}
+.InfoContent {
+    padding: 5%;    
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
+   
+}

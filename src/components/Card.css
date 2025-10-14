@@ -2,7 +2,8 @@
     display:inline-flex;
     flex-direction: column;
 
-    max-width: 100%;
+    width: fit-content;
+    max-width: 400vw;
     min-height: 20vh;
     height: auto;
 

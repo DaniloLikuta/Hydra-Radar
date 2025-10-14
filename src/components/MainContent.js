@@ -7,11 +7,12 @@ export default function MainContent(){
     return(
     <div className="MainContent">
         
-        <Card content="image"/>
+        <Card content="image3"/>
         <Card content="iframe"/>
 
-        <Card content="image"/>
-        <Card/>
+        <Card content="image1"/>
+        
+        <Card content="image2"/>
 
         <Card/>
         <Card/>
